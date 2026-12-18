@@ -1,0 +1,17 @@
+{
+  "نسخه": "azan-v1",
+  "تعداد": 11,
+  "خوانندگان": [
+    {"ترتیب": 1, "عنوان": "رحیم موذن‌زاده", "فایل": "rahim_moazenzadeh.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/rahim_moazenzadeh.mp3", "حجم_بایت": 267695, "حجم": "261 KB", "مدت_ثانیه": 265.79, "مدت": "4:26"},
+    {"ترتیب": 2, "عنوان": "قاسم رضیعی", "فایل": "ghasem_raziayi.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/ghasem_raziayi.mp3", "حجم_بایت": 2596704, "حجم": "2.48 MB", "مدت_ثانیه": 315.95, "مدت": "5:16"},
+    {"ترتیب": 3, "عنوان": "حسین کرمی", "فایل": "hossein_karami.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/hossein_karami.mp3", "حجم_بایت": 2880380, "حجم": "2.75 MB", "مدت_ثانیه": 283.52, "مدت": "4:44"},
+    {"ترتیب": 4, "عنوان": "حمیدرضا آل‌اجگردی", "فایل": "hamidreza_alajgerdi.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/hamidreza_alajgerdi.mp3", "حجم_بایت": 4729408, "حجم": "4.51 MB", "مدت_ثانیه": 292.76, "مدت": "4:53"},
+    {"ترتیب": 5, "عنوان": "راغب مصطفی غلوش", "فایل": "ragheb_mostafa_ghalush.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/ragheb_mostafa_ghalush.mp3", "حجم_بایت": 3033482, "حجم": "2.89 MB", "مدت_ثانیه": 298.83, "مدت": "4:59"},
+    {"ترتیب": 6, "عنوان": "سیدمحسن خدام حسینی", "فایل": "seyed_mohsen_khodam_hosseini.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/seyed_mohsen_khodam_hosseini.mp3", "حجم_بایت": 2960351, "حجم": "2.82 MB", "مدت_ثانیه": 291.51, "مدت": "4:52"},
+    {"ترتیب": 7, "عنوان": "سیدمتولی عبدالعال", "فایل": "seyed_motavali_abdolal.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/seyed_motavali_abdolal.mp3", "حجم_بایت": 1520880, "حجم": "1.45 MB", "مدت_ثانیه": 304.66, "مدت": "5:05"},
+    {"ترتیب": 8, "عنوان": "محمدحسین ابوریه", "فایل": "mohammad_hossein_aborieh.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/mohammad_hossein_aborieh.mp3", "حجم_بایت": 333824, "حجم": "326 KB", "مدت_ثانیه": 328.49, "مدت": "5:28"},
+    {"ترتیب": 9, "عنوان": "روح‌الله کاظم‌زاده (انتظار)", "فایل": "rohollah_kazemzadeh_entezar.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/rohollah_kazemzadeh_entezar.mp3", "حجم_بایت": 2627328, "حجم": "2.51 MB", "مدت_ثانیه": 328.42, "مدت": "5:28"},
+    {"ترتیب": 10, "عنوان": "کریم منصوری", "فایل": "karim_mansouri.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/karim_mansouri.mp3", "حجم_بایت": 2138511, "حجم": "2.04 MB", "مدت_ثانیه": 209.33, "مدت": "3:29"},
+    {"ترتیب": 11, "عنوان": "مهدی یراحی", "فایل": "mehdi_yarrahi.mp3", "لینک": "https://raw.githubusercontent.com/teamqoder-svg/taqvim-files/main/azan/mehdi_yarrahi.mp3", "حجم_بایت": 9611853, "حجم": "9.17 MB", "مدت_ثانیه": 290.09, "مدت": "4:50"}
+  ]
+}
