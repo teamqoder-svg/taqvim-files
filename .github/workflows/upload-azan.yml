@@ -38,11 +38,16 @@ jobs:
       - name: Verify files
         run: |
           set -euo pipefail
+          count=0
           for f in azan/*.mp3; do
-            dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f")
-            echo "$f duration=$dur"
-            test -n "$dur"
+            size=$(stat -c%s "$f")
+            head3=$(head -c 3 "$f" | od -An -tx1 | tr -d ' \n')
+            echo "$f size=$size head=$head3"
+            test "$size" -gt 100000
+            test "$head3" = "494433" || test "${head3:0:2}" = "ff"
+            count=$((count+1))
           done
+          test "$count" -eq 11
       - name: Commit and push
         run: |
           set -euo pipefail
