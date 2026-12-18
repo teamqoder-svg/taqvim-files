@@ -58,6 +58,5 @@ jobs:
             echo "No new files to commit"
           else
             git commit -m "add azan audio files"
-            git pull --rebase origin main
-            git push origin main
+            git push origin HEAD:refs/heads/main
           fi
